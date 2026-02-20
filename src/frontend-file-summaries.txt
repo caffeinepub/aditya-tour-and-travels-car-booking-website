@@ -1,0 +1,13 @@
+{
+  "frontend/src/App.tsx": "Main application component with page navigation, authentication state management, profile setup modal, and theme provider integration.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for all backend operations including user profiles, bookings, contact forms, and admin functions with proper cache invalidation.",
+  "frontend/src/components/Header.tsx": "Responsive navigation header with logo, menu items, authentication button, and mobile menu support.",
+  "frontend/src/components/Footer.tsx": "Footer component with company information, quick links, contact details, and attribution.",
+  "frontend/src/components/ProfileSetupModal.tsx": "Modal dialog for first-time user profile setup with name, email, and phone fields.",
+  "frontend/src/pages/HomePage.tsx": "Landing page with hero section, services showcase, features grid, and call-to-action sections.",
+  "frontend/src/pages/BookingPage.tsx": "Booking form page with city selection, date/time pickers, vehicle type selection, fare calculation, and booking confirmation.",
+  "frontend/src/pages/DashboardPage.tsx": "User dashboard displaying current and past bookings with detailed information in tabbed layout.",
+  "frontend/src/pages/AdminPage.tsx": "Admin panel with tabs for managing bookings, viewing users, and reviewing contact inquiries with status update functionality.",
+  "frontend/src/pages/ContactPage.tsx": "Contact page with company information cards and inquiry form for customer messages.",
+  "frontend/src/index.css": "Global styles with OKLCH color system customized with blue primary color theme for travel/transportation brand identity."
+}
